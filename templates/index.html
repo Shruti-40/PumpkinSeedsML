@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Pumpkin Seed Classifier</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Segoe UI", Tahoma, sans-serif;
+            background: linear-gradient(120deg, #1d2671, #c33764);
+            min-height: 100vh;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .container {
+            width: 440px;
+            padding: 35px;
+            border-radius: 16px;
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+            color: #fff;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 30px;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+        }
+
+        label {
+            font-size: 13px;
+            font-weight: 600;
+            margin-top: 12px;
+            display: block;
+            color: #f1f1f1;
+        }
+
+        input[type="text"] {
+            width: 100%;
+            padding: 9px 12px;
+            margin-top: 6px;
+            border-radius: 8px;
+            border: none;
+            font-size: 14px;
+            background: rgba(255, 255, 255, 0.85);
+            color: #333;
+        }
+
+        input[type="text"]:focus {
+            outline: none;
+            box-shadow: 0 0 0 2px #ff8a00;
+        }
+
+        .btn {
+            width: 100%;
+            margin-top: 25px;
+            padding: 12px;
+            background: linear-gradient(135deg, #ff8a00, #ff3d00);
+            border: none;
+            border-radius: 10px;
+            font-size: 16px;
+            font-weight: bold;
+            color: #fff;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(255, 138, 0, 0.4);
+        }
+
+        .footer {
+            margin-top: 18px;
+            text-align: center;
+            font-size: 12px;
+            color: #e0e0e0;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h2>🌱 Pumpkin Seed Classifier</h2>
+
+    <form action="/predict" method="post">
+
+        <label>Area</label>
+        <input type="text" name="area" required>
+
+        <label>Perimeter</label>
+        <input type="text" name="perimeter" required>
+
+        <label>Major Axis Length</label>
+        <input type="text" name="major_axis_length" required>
+
+        <label>Minor Axis Length</label>
+        <input type="text" name="minor_axis_length" required>
+
+        <label>Convex Area</label>
+        <input type="text" name="convex_area" required>
+
+        <label>Equiv Diameter</label>
+        <input type="text" name="equiv_diameter" required>
+
+        <label>Eccentricity</label>
+        <input type="text" name="eccentricity" required>
+
+        <label>Solidity</label>
+        <input type="text" name="solidity" required>
+
+        <label>Extent</label>
+        <input type="text" name="extent" required>
+
+        <label>Roundness</label>
+        <input type="text" name="roundness" required>
+
+        <label>Aspect Ratio</label>
+        <input type="text" name="aspect_ration" required>
+
+        <label>Compactness</label>
+        <input type="text" name="compactness" required>
+
+        <button type="submit" class="btn">Predict</button>
+    </form>
+
+    <div class="footer">
+        Machine Learning Project • Pumpkin Seed Analysis
+    </div>
+</div>
+
+</body>
+</html>
